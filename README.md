@@ -1,161 +1,167 @@
-# Hi 👋, I'm Varuna Kumari
+change this code and make it for now 
 
-\<h3 align="center">Python Backend Developer | B.Tech AI & Data Science @ IIIT Raichur\</h3>
+<div align="right" style="margin-top: -40px;">
+    <img src="https://komarev.com/ghpvc/?username=varunaKumari&label=Visitors&color=00bcd4&style=flat-square">
+    <img src="https://img.shields.io/github/followers/varunaKumari.svg?style=social&label=Follow&color=00bcd4">
+</div>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com/?lines=Python+Backend+Developer;Building+RESTful+APIs;FastAPI+%26+PostgreSQL;Designing+Backend+Systems;Problem+Solving+Enthusiast&center=true&size=22&color=00BCD4](https://readme-typing-svg.herokuapp.com/?lines=Python+Backend+Developer;Building+RESTful+APIs;FastAPI+%26+PostgreSQL;Designing+Backend+Systems;Problem+Solving+Enthusiast\&center=true\&size=22\&color=00BCD4)" /> \</p>
+<h1 align="center" style="color: #00bcd4; text-shadow: 2px 2px 10px rgba(0, 188, 212, 0.6); font-family: 'Poppins', sans-serif;">
+    Hi <img width="35" src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif">, I'm Varuna Kumari
+</h1>
 
-\<p align="right">   \<img src="[https://komarev.com/ghpvc/?username=varunaKumari&label=Visitors&color=00bcd4&style=flat-square](https://komarev.com/ghpvc/?username=varunaKumari\&label=Visitors\&color=00bcd4\&style=flat-square)" />   \<img src="[https://img.shields.io/github/followers/varunaKumari?style=social&label=Follow](https://img.shields.io/github/followers/varunaKumari?style=social\&label=Follow)" /> \</p>
+<h1 align="center" style="font-family: 'Poppins', sans-serif;">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+Data+Science+Undergrad;Building+Full-Stack+Applications;Competitive+Programmer;Crafting+Seamless+User+Experiences;Evolving+as+a+Developer;&center=true&size=20&color=00bcd4&font-family=Poppins">
+</h1>
 
----
+<div style="background: rgba(0, 188, 212, 0.1); border-radius: 15px; padding: 20px; box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3); font-family: 'Poppins', sans-serif;">
+<ul style="list-style-type: none; padding-left: 0;">
+    <li style="margin-bottom: 10px;">🎓 B.Tech in <strong style="color: #00bcd4;">AI & Data Science</strong> at IIIT Raichur (CGPA: 7.88)</li>
+    <li style="margin-bottom: 10px;">🖊️ A Real-Time Collaborative Whiteboard — <strong style="color: #00bcd4;">Multi-User Whiteboard</strong></li>
+    <li style="margin-bottom: 10px;">📱 A Real-Time AI-Enhanced Social Platform — <strong style="color: #00bcd4;">SocialMedia</strong></li>
+    <li style="margin-bottom: 10px;">👨‍💻 All of my projects are available at <a href="https://3-d-portfolio-delta-nine.vercel.app/" style="color: #00bcd4; text-decoration: none; font-weight: bold;">
+    Portfolio
+</a></li>
+    <li style="margin-bottom: 10px;">📫 Reach me at: <strong style="color: #00bcd4;">varunakumari2102@gmail.com</strong></li>
+    <li style="margin-bottom: 10px;">🏆 <span style="color: gold;">Amazon FFE Scholar 2025</span> | <span style="color: lightgreen;">Infosys Pragati Cohort 6</span></li>
+    <li style="margin-bottom: 10px;">🏆 <span style="color: lightgreen;">Expert💙: Codeforces</span> | <span style="color: gold;">3⭐ CodeChef</span> | <span style="color: orange;">350+ LeetCode Problems</span></li>
+</ul>
+</div>
 
-## 👩‍💻 About Me
+## Connect with Me
 
-- 🎓 Pursuing B.Tech in **Artificial Intelligence and Data Science** at IIIT Raichur.
-- 💻 Currently focusing on **Python Backend Development**.
-- ⚙️ Working with **Python, FastAPI, REST APIs and PostgreSQL**.
-- 🗄️ Interested in database design, backend architecture and scalable systems.
-- 🚀 Building backend-focused projects involving inventory management and API development.
-- 🏆 Amazon FFE Scholar 2025.
-- 🌱 Continuously learning and improving my software engineering skills.
-- 🌐 Portfolio: [Visit My Portfolio](https://3-d-portfolio-delta-nine.vercel.app/)
-- 📫 Email: [**varunakumari2102@gmail.com**](mailto\:varunakumari2102@gmail.com)
+<div align="center" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; padding: 20px; border-radius: 15px; background: linear-gradient(135deg, rgba(0, 188, 212, 0.2), rgba(0, 188, 212, 0.4)); box-shadow: 0 6px 20px rgba(0, 188, 212, 0.4);">
+    <a href="https://www.linkedin.com/in/varuna-kumari" target="_blank">
+        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="https://3-d-portfolio-delta-nine.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+    </a>
+    <a href="mailto:varunakumari2102@gmail.com">
+        <img src="https://img.shields.io/badge/Email-D44638?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <a href="https://github.com/varunaKumari" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+</div>
 
----
+## My Skill Set
 
-## 🔗 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/varuna-kumari](https://www.linkedin.com/in/varuna-kumari)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/varunaKumari](https://github.com/varunaKumari)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://3-d-portfolio-delta-nine.vercel.app/](https://3-d-portfolio-delta-nine.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:varunakumari2102\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D44638?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D44638?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
----
-
-## 🛠️ Technical Skills
-
-### Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" />
-\</p>
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi](https://skillicons.dev/icons?i=fastapi)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)" />
-\</p>
-
-### Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgresql](https://skillicons.dev/icons?i=postgresql)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Alembic-6BAA75?style=for-the-badge](https://img.shields.io/badge/Alembic-6BAA75?style=for-the-badge)" />
-\</p>
-
-### Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode](https://skillicons.dev/icons?i=git,github,postman,vscode)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge)" />
-\</p>
-
-### Core Concepts
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/OOP-00BCD4?style=flat-square](https://img.shields.io/badge/OOP-00BCD4?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/DSA-00BCD4?style=flat-square](https://img.shields.io/badge/DSA-00BCD4?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/DBMS-00BCD4?style=flat-square](https://img.shields.io/badge/DBMS-00BCD4?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/RESTful%20Architecture-00BCD4?style=flat-square](https://img.shields.io/badge/RESTful%20Architecture-00BCD4?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database%20Design-00BCD4?style=flat-square](https://img.shields.io/badge/Database%20Design-00BCD4?style=flat-square)" />
-\</p>
-
----
+<div align="center">
+    <table style="width: 100%; text-align: center; border-spacing: 10px; font-family: 'Poppins', sans-serif;">
+        <tr>
+            <td valign="top" width="100%" colspan="3">
+                <h3 style="color: #00bcd4;">Languages</h3>
+                <img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,html,css" />
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="33%">
+                <h3 style="color: #00bcd4;">Frontend</h3>
+                <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
+            </td>
+            <td valign="top" width="33%">
+                <h3 style="color: #00bcd4;">Backend & APIs</h3>
+                <img src="https://skillicons.dev/icons?i=nodejs,express,graphql" />
+                <br/>
+                <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+                <img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+            </td>
+            <td valign="top" width="33%">
+                <h3 style="color: #00bcd4;">Databases</h3>
+                <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase" />
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="50%" colspan="1">
+                <h3 style="color: #00bcd4;">Cloud & Tools</h3>
+                <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,postman" />
+            </td>
+            <td valign="top" width="50%" colspan="2">
+                <h3 style="color: #00bcd4;">Core Concepts</h3>
+                <img src="https://img.shields.io/badge/DSA-00bcd4?style=flat-square&logoColor=white" />
+                <img src="https://img.shields.io/badge/OOP-00bcd4?style=flat-square&logoColor=white" />
+                <img src="https://img.shields.io/badge/DBMS-00bcd4?style=flat-square&logoColor=white" />
+                <img src="https://img.shields.io/badge/Operating_Systems-00bcd4?style=flat-square&logoColor=white" />
+                <img src="https://img.shields.io/badge/System_Design-00bcd4?style=flat-square&logoColor=white" />
+            </td>
+        </tr>
+    </table>
+</div>
 
 ## 🚀 Featured Projects
 
-### 📦 ShelfSense — Order & Inventory Management System
+<div style="background: rgba(0, 188, 212, 0.1); border-radius: 15px; padding: 20px; box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3); font-family: 'Poppins', sans-serif; margin-bottom: 20px;">
 
-> A backend-focused order and inventory management system designed for cafes and coffee-shop supply distributors.
+### 🖊️ Multi-User Real-Time Whiteboard
+> A collaborative whiteboard application enabling multiple concurrent users to draw, write, and interact on a shared canvas with instant state synchronization.
 
-- Replaces spreadsheet-based inventory tracking with a structured inventory management workflow.
-- Implements atomic stock reservation to ensure all-or-nothing order processing.
-- Uses an append-only inventory ledger to maintain transaction history.
-- Focuses on inventory consistency, order management and reliable stock tracking.
+- Built with **Next.js**, **GraphQL subscriptions**, **WebSockets**, and **HTML Canvas**
+- Achieved low-latency updates and consistent rendering across all connected clients
+- Designed a scalable full-stack architecture with a structured GraphQL API for managing users, sessions, and board state
 
-**Key Areas:** Backend Development | Inventory Management | Database Transactions | REST APIs
+`Next.js` `GraphQL` `WebSockets` `HTML Canvas` `TypeScript`
 
----
+</div>
 
-### 💡 PromptBudget — AI Spend Intelligence
+<div style="background: rgba(0, 188, 212, 0.1); border-radius: 15px; padding: 20px; box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3); font-family: 'Poppins', sans-serif;">
 
-> An AI-powered application designed to analyze and monitor LLM API spending.
+### 📱 SocialMedia — Real-Time AI-Enhanced Social Platform
+> A full-fledged social media platform for teenagers and developers with real-time communication, AI-driven personalisation, and a modern UI.
 
-- Tracks AI API usage and spending.
-- Provides cost analytics and forecasting.
-- Identifies overlapping prompts and optimization opportunities.
-- Implements protected routes and database-backed functionality.
+- Modular monorepo-based backend architecture for maintainability and performance
+- AI-driven features to enhance personalisation and user engagement
+- Supports seamless content sharing, instant updates, and smooth multi-user interactions
 
-**Tech Stack:** Next.js | TypeScript | Supabase | PostgreSQL | Claude API
+`React` `Node.js` `WebSockets` `REST API` `TypeScript`
 
----
+</div>
 
 ## 🏆 Competitive Programming
 
-\<p align="center">
-&#x20; \<a href="[https://codeforces.com/profile/kaizopearl](https://codeforces.com/profile/kaizopearl)">
-&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-Expert-blue?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-Expert-blue?style=for-the-badge\&logo=codeforces)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.codechef.com/users/VarunaKumari](https://www.codechef.com/users/VarunaKumari)">
-&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-3%20Star-brown?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-3%20Star-brown?style=for-the-badge\&logo=codechef)" />
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/varuna_kumari](https://leetcode.com/varuna_kumari)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-350%2B%20Solved-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-350%2B%20Solved-orange?style=for-the-badge\&logo=leetcode)" />
-&#x20; \</a>
-\</p>
+<div align="center">
 
-| Platform   | Handle                                                      | Achievement                  |
-| ---------- | ----------------------------------------------------------- | ---------------------------- |
-| Codeforces | [kaizopearl](https://codeforces.com/profile/kaizopearl)     | Expert · 1400+ Rating        |
-| CodeChef   | [VarunaKumari](https://www.codechef.com/users/VarunaKumari) | 3★ · 1600+ Rating            |
-| LeetCode   | [varuna_kumari](https://leetcode.com/varuna_kumari)         | 350+ Problems · 1400+ Rating |
+| Platform | Handle | Achievement |
+|---|---|---|
+| Codeforces | [kaizopearl](https://codeforces.com/profile/kaizopearl) | **Expert** · 1400+ Rating · 200+ graph problems |
+| CodeChef | [VarunaKumari](https://www.codechef.com/users/VarunaKumari) | **3★** · 1600+ Rating |
+| LeetCode | [varuna_kumari](https://leetcode.com/varuna_kumari) | 350+ problems solved · 1400+ Rating |
+
+</div>
+
+## 🎖️ Recognitions
+
+<div style="background: rgba(0, 188, 212, 0.1); border-radius: 15px; padding: 20px; box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3); font-family: 'Poppins', sans-serif;">
+<ul style="list-style-type: none; padding-left: 0;">
+    <li style="margin-bottom: 10px;">🏅 <strong style="color: #00bcd4;">Amazon Foundation for Excellence Scholar 2025</strong> — Selected among the top 500+ candidates nationwide for the FFE × Amazon scholarship and mentorship programme <em>(May 2025 – Feb 2026)</em></li>
+    <li style="margin-bottom: 10px;">🏅 <strong style="color: #00bcd4;">Infosys Pragati: Path to Future — Cohort 6</strong> — 12-week skilling programme focused on AI/ML, personal development, and career readiness for women in tech <em>(Aug 2025 – Oct 2025)</em></li>
+</ul>
+</div>
+
+
+## Github Stats
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/anuraghazra/github-readme-stats">
+        <img src="https://github-readme-stats.vercel.app/api?username=varunaKumari&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00b7b7&icon_color=00b7b7&text_color=ffffff&include_all_commits=true&count_private=true" width="500"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://git.io/streak-stats" title="Go to Source">
+        <img width="500" src="https://github-readme-streak-stats.herokuapp.com?user=varunaKumari&hide_border=true&background=0D1117&ring=00b7b7&fire=00b7b7&currStreakLabel=00b7b7&sideLabels=ffffff&dates=ffffff&sideNums=00b7b7&currStreakNum=ffffff"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varunaKumari&layout=compact&hide_border=true&bg_color=0d1117&title_color=00b7b7&text_color=ffffff" height="160" />
+</p>
 
 ---
 
-## 🎖️ Achievements & Recognitions
-
-- 🏅 **Amazon Foundation for Excellence Scholar 2025** — Selected for the FFE × Amazon scholarship and mentorship programme.
-- 🏅 **Infosys Pragati: Path to Future — Cohort 6** — 12-week skilling programme focused on technology, personal development and career readiness.
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=varunaKumari&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00b7b7&icon_color=00b7b7&text_color=ffffff&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=varunaKumari\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=00b7b7\&icon_color=00b7b7\&text_color=ffffff\&include_all_commits=true\&count_private=true)" />
-&#x20; \<img height="180" src="[https://github-readme-streak-stats.herokuapp.com?user=varunaKumari&hide_border=true&background=0D1117&ring=00b7b7&fire=00b7b7&currStreakLabel=00b7b7&sideLabels=ffffff&dates=ffffff&sideNums=00b7b7&currStreakNum=ffffff](https://github-readme-streak-stats.herokuapp.com?user=varunaKumari\&hide_border=true\&background=0D1117\&ring=00b7b7\&fire=00b7b7\&currStreakLabel=00b7b7\&sideLabels=ffffff\&dates=ffffff\&sideNums=00b7b7\&currStreakNum=ffffff)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=varunaKumari&layout=compact&hide_border=true&bg_color=0d1117&title_color=00b7b7&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=varunaKumari\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=00b7b7\&text_color=ffffff)" />
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<b>Building reliable backend systems, solving problems and continuously learning.\</b>
-&#x20; \<br/>\<br/>
-&#x20; \<a href="mailto\:varunakumari2102\@gmail.com">Let's Connect!\</a>
-\</p>
+<p align="center" style="font-family: 'Poppins', sans-serif;">
+  <i>Feel free to reach out for collaborations, internships, or just a good conversation about tech!</i><br/>
+  <a href="mailto:varunakumari2102@gmail.com" style="color: #00bcd4; text-decoration: none; font-weight: bold;">varunakumari2102@gmail.com</a>
+</p>
